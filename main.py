@@ -1,4 +1,4 @@
-"""Grandma's one-liner, first draft for voice.
+"""Grandma's one-liner, revised for voice.
 
 No capitals, no punctuation, and the message argues with the phone
 itself. That is the whole joke, and it reads like a real grandma
